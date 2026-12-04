@@ -7,7 +7,7 @@ layout: page
 
 - Xi'an Tieyi High School Soccer Team: won the 8th place in the 2016-2017 National High-School Campus Soccer League
 
-- Virginia Tech Chinese Soccer Team: participated intramural games and New River United League each year
+- Virginia Tech Chinese Soccer Team: participated intramural games and New River United League
   
 - Johns Hopkins University Chinese Soccer Team: participated Howard County Soccer League
   
